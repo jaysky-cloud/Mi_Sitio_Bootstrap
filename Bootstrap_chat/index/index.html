@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sitio web responsivo con Bootstrap">
+  <meta name="keywords" content="Bootstrap, Sitio Web, SEO, Responsive">
+  <meta name="author" content="Tu Nombre">
+  <title>Mi Sitio Bootstrap</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Iconos Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Estilos personalizados -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ENCABEZADO -->
+  <header class="bg-dark text-white text-center p-4">
+    <h1>Entre Susurros</h1> <!-- 🔹 Ingresa tu título -->
+    <p>Solo el viento recuerda lo que realmente paso</p> <!-- 🔹 Ingresa subtítulo -->
+  </header>
+
+  <!-- MENÚ DE NAVEGACIÓN -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+  <img src="../imagenes/hand.png" alt="Logo" width="40" height="40" class="me-2">
+  Entre Susurros
+</a><!-- 🔹 Aquí puedes poner un texto o imagen -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- SECCIÓN CON COLUMNAS -->
+  <section class="container my-5">
+    <div class="row text-center">
+      <div class="col-md-4">
+        <img src="../imagenes/mon.png" alt="Leyendas" width="60" height="60" class="mb-3">
+        <h3>Leyendas</h3> <!-- 🔹 Texto -->
+        <p>Cada lugar guarda un susurro esperando ser escuchado</p> <!-- 🔹 Texto -->
+      </div>
+      <div class="col-md-4">
+        <img src="../imagenes/mitod.png" alt="Mitos" width="60" height="60" class="mb-3">
+        <h3>Mitos</h3>
+        <p>¿Verdad o Mentira? ¿Lo descubrimos?...</p>
+      </div>
+      <div class="col-md-4">
+        <img src="../imagenes/testimonios.png" alt="Testimonios" width="60" height="60" class="mb-3">
+        <h3>Testimonios</h3>
+        <p>Hace tiempo, cuando...</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN CON IMAGEN -->
+  <section class="container my-5">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <h2>¿Tienes tiempo libre? Perfecto, exploremos...</h2> <!-- 🔹 Texto -->
+        <p>El tiempo se ha encargado de guardar recuerdos, dolores y experiencias, alguna vez todo
+          lo anterior tiene que salir, y la unica forma de que salga es por medio de susurros... 
+          Ten cuidado de no hablar lo suficientemente fuerte, puedes ser escuchado por lo que no deberias,
+          toma asiento, presta atención y recuerda, vivimos entre susurros.
+        </p> <!-- 🔹 Texto -->
+      </div>
+      <div class="col-md-6">
+        <!-- 🔹 Imagen -->
+        <img src="../imagenes/123.jpg" alt="Imagen descriptiva" class="img-fluid rounded shadow">
+      </div>
+    </div>
+  </section>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="bg-black text-white text-center p-3">
+    <p>&copy; 2025 - Entre Susurros | Todos los derechos reservados</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
